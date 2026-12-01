@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 30px auto;
+    justify-content: center;
+    background: #363533;
+    color: #222;
+}
+
+main {
+    max-width: min(90%, 700px);
+    background: #eadbbd;
+    margin: 60px auto;
+    border: 2px solid #e8b725;
+    border-radius: 16px;
+}
+
+h1 {
+    margin: 0;
+    text-align: center;
+}
+
+#resultBox {
+    padding: 24px;
+}
+
+#resultBox p {
+    font-size: 1.2rem;
+}
+
+.passed {
+    color: green;
+    font-weight: bold;
+}
+
+.failed {
+    color: red;
+    font-weight: bold;
+    text-decoration: line-through;
+}

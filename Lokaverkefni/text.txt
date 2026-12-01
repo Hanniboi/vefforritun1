@@ -1,0 +1,25 @@
+-Hugmynd fyrir lokaverkefni-
+
+Must -> -> -> !!!Bílar!!!
+ekki global motors tengt
+
+- leikur?
+- kappaksturs tengt?
+    - velja bíl 
+    - talva velur 9 bíla 
+    - hægt að uppfæra bílinn sinn
+    - velja braut
+    - 20 hringir? meira? minna?
+    - peningur eftir hvern hring
+    - peningur fer eftir sæti
+
+- idle leikur
+    - byrjar á fyrst braut
+    - byrjar með fyrsta bílinn 
+    - byrjar í 12 sæti 
+    - eftir hver hring fær spilari pening 
+    - hægt að uppfæra bílinn til að fara hraðar og fá meiri pening
+    - margar brautir
+    - þarf að vinna braut og kaupa næstu braut til að fara yfir
+    - hver braut er erfiðari en fyrri
+    - talva verður erfirari á hverri braut
